@@ -1,0 +1,9 @@
+torch==2.14.1
+transformers==4.57.1
+safetensors==0.8.0
+Pillow==13.0.0
+matplotlib==3.10.0
+requests==2.34.2
+kagglehub==1.0.3
+scikit-learn==1.6.1
+tqdm==4.67.3
